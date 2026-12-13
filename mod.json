@@ -1,0 +1,10 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "mac": "2.2091", "android": "2.2091", "ios": "2.2091" },
+  "id": "levelcomparer.precision-analyzer",
+  "name": "Precision Analyzer",
+  "version": "1.0.0",
+  "developer": "levelcomparer",
+  "description": "Compare level layout statistics against your own scanned levels.",
+  "tags": ["editor", "utility"]
+}
